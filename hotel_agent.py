@@ -277,6 +277,31 @@ EVAL_CASES = [
         "expected_hotels": ["Alpine Lodge"],
         "expected_keywords": ["ski", "spa", "Alps"],
     },
+    {
+        "query": "Traditional riad in Morocco with cooking classes",
+        "expected_hotels": ["Riad Amber Palace"],
+        "expected_keywords": ["riad", "cooking", "Marrakech"],
+    },
+    {
+        "query": "Hotel near fjords in Norway with northern lights",
+        "expected_hotels": ["Nordic Fjord Hotel"],
+        "expected_keywords": ["fjord", "northern lights"],
+    },
+    {
+        "query": "City break hotel in Prague with castle views",
+        "expected_hotels": ["Prague Castle View"],
+        "expected_keywords": ["Prague", "castle"],
+    },
+    {
+        "query": "5-star hotel in Croatia near old town",
+        "expected_hotels": ["Dubrovnik Pearl"],
+        "expected_keywords": ["Dubrovnik", "old town"],
+    },
+    {
+        "query": "Lakeside hotel in Italy with fine dining",
+        "expected_hotels": ["Lake Como Grand Villa"],
+        "expected_keywords": ["lake", "Italy", "dining"],
+    },
 ]
 
 

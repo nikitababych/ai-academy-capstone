@@ -58,7 +58,7 @@ python hotel_agent.py chat     # Chat only (requires prior ingest)
 
 ## Evaluation
 
-The evaluation harness tests 5 queries against expected hotel matches:
+The evaluation harness tests 10 queries against expected hotel matches:
 
 | Query | Expected Hotels |
 |---|---|
@@ -67,6 +67,11 @@ The evaluation harness tests 5 queries against expected hotel matches:
 | Family hotel with kids club < €200 | Costa del Sol, Azure Shores, Tenerife |
 | Luxury overwater villa with diving | Maldives Coral |
 | Ski hotel in Alps with spa | Alpine Lodge |
+| Traditional riad with cooking classes | Riad Amber Palace |
+| Fjords in Norway with northern lights | Nordic Fjord Hotel |
+| City break in Prague with castle views | Prague Castle View |
+| 5-star in Croatia near old town | Dubrovnik Pearl |
+| Lakeside Italy with fine dining | Lake Como Grand Villa |
 
 ## Project Structure
 
