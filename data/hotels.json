@@ -1,0 +1,230 @@
+[
+  {
+    "id": "H001",
+    "name": "Azure Shores Resort & Spa",
+    "location": "Antalya, Turkey",
+    "stars": 5,
+    "rating": 9.2,
+    "price_per_night_eur": 185,
+    "boards": ["All Inclusive", "Ultra All Inclusive"],
+    "rooms": [
+      {"type": "Standard Double", "description": "30 sqm room with balcony, sea view, king-size bed, minibar, air conditioning, flat-screen TV, and marble bathroom with rain shower.", "max_guests": 2},
+      {"type": "Family Suite", "description": "55 sqm suite with separate living area, two bedrooms, children's play corner, two bathrooms, and a large terrace overlooking the pool.", "max_guests": 5},
+      {"type": "Deluxe Swim-Up", "description": "40 sqm ground-floor room with direct pool access from private terrace, premium bedding, Nespresso machine, and outdoor daybed.", "max_guests": 2}
+    ],
+    "amenities": ["Private beach", "3 outdoor pools", "Indoor heated pool", "Full-service spa", "Fitness center", "Kids club (4-12 years)", "Water slides", "Tennis courts", "5 restaurants", "3 bars", "Free WiFi", "Airport shuttle"],
+    "description": "Azure Shores Resort & Spa is a luxurious beachfront property nestled along the stunning Turkish Riviera. The resort features pristine sandy beaches, crystal-clear waters, and lush Mediterranean gardens. Guests enjoy world-class dining across five themed restaurants, from authentic Turkish cuisine to Italian fine dining. The award-winning spa offers traditional hammam treatments and modern wellness therapies. Ideal for families and couples seeking a premium all-inclusive holiday experience.",
+    "highlights": ["Beachfront location", "Award-winning spa", "Water park for kids", "Evening entertainment shows"],
+    "distance_to_airport_km": 35,
+    "distance_to_city_center_km": 12
+  },
+  {
+    "id": "H002",
+    "name": "Santorini Breeze Boutique Hotel",
+    "location": "Oia, Santorini, Greece",
+    "stars": 4,
+    "rating": 9.5,
+    "price_per_night_eur": 320,
+    "boards": ["Bed & Breakfast", "Half Board"],
+    "rooms": [
+      {"type": "Cave Suite", "description": "Traditional Cycladic cave-style suite carved into the caldera cliff, 35 sqm with private plunge pool, king bed, and panoramic sunset views.", "max_guests": 2},
+      {"type": "Honeymoon Suite", "description": "45 sqm romantic suite with outdoor jacuzzi, champagne on arrival, four-poster bed, and unobstructed caldera views from the private balcony.", "max_guests": 2},
+      {"type": "Superior Double", "description": "28 sqm whitewashed room with traditional vaulted ceiling, queen bed, private terrace with Aegean Sea views, and luxury bathroom amenities.", "max_guests": 2}
+    ],
+    "amenities": ["Infinity pool", "Caldera views", "Rooftop restaurant", "Wine bar", "Concierge service", "Free WiFi", "Sunset terrace", "Yoga sessions", "Airport transfer"],
+    "description": "Perched on the dramatic cliffs of Oia, Santorini Breeze Boutique Hotel offers an intimate and romantic escape with breathtaking caldera views. Each suite is uniquely designed in traditional Cycladic architecture with modern luxury touches. The rooftop restaurant serves contemporary Greek cuisine paired with local Assyrtiko wines. Watch the world-famous Oia sunset from your private terrace or the hotel's panoramic sunset lounge. Perfect for couples and honeymooners seeking an unforgettable Greek island experience.",
+    "highlights": ["Iconic Oia sunset views", "Private plunge pools", "Authentic Greek cuisine", "Intimate boutique atmosphere"],
+    "distance_to_airport_km": 20,
+    "distance_to_city_center_km": 0.5
+  },
+  {
+    "id": "H003",
+    "name": "Alpine Lodge & Wellness",
+    "location": "Zermatt, Switzerland",
+    "stars": 4,
+    "rating": 8.8,
+    "price_per_night_eur": 275,
+    "boards": ["Bed & Breakfast", "Half Board", "Full Board"],
+    "rooms": [
+      {"type": "Mountain View Double", "description": "25 sqm cozy room with Matterhorn views, wooden alpine decor, queen bed, heated bathroom floors, and a small balcony.", "max_guests": 2},
+      {"type": "Family Apartment", "description": "60 sqm two-bedroom apartment with kitchenette, living room with fireplace, ski storage, and panoramic mountain views.", "max_guests": 6},
+      {"type": "Chalet Suite", "description": "50 sqm premium suite with private sauna, freestanding bathtub facing the Matterhorn, king bed, and luxury Swiss toiletries.", "max_guests": 2}
+    ],
+    "amenities": ["Ski-in/ski-out access", "Indoor pool", "Sauna & steam room", "Spa treatments", "Ski rental shop", "Restaurant with fondue specialties", "Bar with fireplace", "Free WiFi", "Ski school for children", "Guided hiking tours"],
+    "description": "Alpine Lodge & Wellness is a charming mountain retreat in car-free Zermatt, offering direct access to world-class skiing and hiking trails with iconic Matterhorn views. The lodge combines traditional Swiss chalet warmth with modern comfort. After a day on the slopes, unwind in the wellness area featuring an indoor pool, multiple saunas, and rejuvenating spa treatments. The restaurant serves hearty Swiss cuisine including legendary cheese fondue and raclette. Perfect for winter sports enthusiasts and summer hikers alike.",
+    "highlights": ["Matterhorn panoramic views", "Ski-in/ski-out", "Traditional Swiss cuisine", "Year-round outdoor activities"],
+    "distance_to_airport_km": 75,
+    "distance_to_city_center_km": 0.3
+  },
+  {
+    "id": "H004",
+    "name": "Costa del Sol Family Resort",
+    "location": "Marbella, Spain",
+    "stars": 4,
+    "rating": 8.5,
+    "price_per_night_eur": 145,
+    "boards": ["All Inclusive", "Half Board", "Bed & Breakfast"],
+    "rooms": [
+      {"type": "Standard Twin", "description": "24 sqm room with twin beds, garden view, air conditioning, safe, and bathroom with shower. Ideal for friends traveling together.", "max_guests": 2},
+      {"type": "Family Room", "description": "38 sqm room with double bed and bunk beds for children, separate bathroom area, mini-fridge, and terrace with pool view.", "max_guests": 4},
+      {"type": "Junior Suite", "description": "42 sqm suite with king bed, sitting area, premium sea view balcony, Nespresso machine, and luxury bathroom with bathtub and separate shower.", "max_guests": 3}
+    ],
+    "amenities": ["Large outdoor pool", "Children's pool", "Kids club (3-12 years)", "Teen zone", "Mini golf", "Beach volleyball", "Buffet restaurant", "Snack bar", "Pool bar", "Evening entertainment", "Free WiFi", "Parking"],
+    "description": "Costa del Sol Family Resort is the perfect destination for families seeking sun, fun, and relaxation on Spain's beautiful southern coast. The resort features extensive facilities for all ages, from a supervised kids club and teen zone to a relaxing adults-only pool area. The all-inclusive package covers meals at the buffet restaurant, snacks, and drinks throughout the day. Located just steps from a sandy beach with gentle waves, ideal for young swimmers. Evening entertainment includes live shows, magic acts, and family disco nights.",
+    "highlights": ["Family-friendly atmosphere", "Direct beach access", "All-day entertainment", "Great value all-inclusive"],
+    "distance_to_airport_km": 45,
+    "distance_to_city_center_km": 5
+  },
+  {
+    "id": "H005",
+    "name": "Riad Amber Palace",
+    "location": "Marrakech, Morocco",
+    "stars": 5,
+    "rating": 9.0,
+    "price_per_night_eur": 210,
+    "boards": ["Bed & Breakfast", "Half Board"],
+    "rooms": [
+      {"type": "Deluxe Riad Room", "description": "30 sqm room with traditional Moroccan zellige tilework, carved plaster walls, king bed with silk linens, and courtyard views.", "max_guests": 2},
+      {"type": "Royal Suite", "description": "65 sqm suite with private rooftop terrace, living room with Berber carpets, marble bathroom with copper bathtub, and Atlas Mountain views.", "max_guests": 3},
+      {"type": "Garden Room", "description": "22 sqm ground-floor room opening onto the lush interior garden with fountain, queen bed, traditional decor, and en-suite bathroom.", "max_guests": 2}
+    ],
+    "amenities": ["Rooftop pool", "Traditional hammam", "Cooking classes", "Guided medina tours", "Courtyard garden", "Restaurant with Moroccan cuisine", "Tea lounge", "Free WiFi", "Airport transfer", "Concierge"],
+    "description": "Riad Amber Palace is an exquisite traditional riad hidden within the ancient walls of Marrakech's medina. This lovingly restored 18th-century palace features stunning Moorish architecture, intricate zellige mosaics, and a tranquil courtyard garden with a marble fountain. Guests can enjoy authentic Moroccan cuisine prepared by a private chef, relax in the traditional hammam, or learn the art of tagine cooking in hands-on classes. The rooftop terrace offers panoramic views of the medina and the snow-capped Atlas Mountains. An oasis of calm in the heart of vibrant Marrakech.",
+    "highlights": ["Authentic riad experience", "Traditional hammam spa", "Moroccan cooking classes", "Medina location"],
+    "distance_to_airport_km": 12,
+    "distance_to_city_center_km": 0.2
+  },
+  {
+    "id": "H006",
+    "name": "Nordic Fjord Hotel",
+    "location": "Geiranger, Norway",
+    "stars": 4,
+    "rating": 9.1,
+    "price_per_night_eur": 240,
+    "boards": ["Bed & Breakfast", "Full Board"],
+    "rooms": [
+      {"type": "Fjord View Room", "description": "28 sqm room with floor-to-ceiling windows overlooking Geirangerfjord, queen bed, minimalist Scandinavian design, and heated bathroom floors.", "max_guests": 2},
+      {"type": "Panorama Suite", "description": "48 sqm corner suite with wrap-around windows, king bed, sitting area, binoculars for wildlife watching, and private balcony.", "max_guests": 2},
+      {"type": "Cabin Room", "description": "20 sqm compact room with wooden cabin feel, twin beds, fjord glimpses, and cozy reading nook. Budget-friendly option.", "max_guests": 2}
+    ],
+    "amenities": ["Fjord-view restaurant", "Sauna", "Hot tub with fjord views", "Kayak rental", "Hiking trail access", "Northern lights viewing deck", "Library lounge", "Free WiFi", "Bicycle rental", "Guided fjord cruises"],
+    "description": "Nordic Fjord Hotel sits at the edge of the UNESCO-listed Geirangerfjord, one of Norway's most spectacular natural wonders. The hotel's clean Scandinavian design frames the dramatic fjord landscape through panoramic windows. Guests can explore the fjord by kayak, hike to stunning viewpoints like Flydalsjuvet, or simply relax in the outdoor hot tub while watching waterfalls cascade down sheer cliff faces. The restaurant showcases New Nordic cuisine with locally sourced seafood and seasonal ingredients. In winter, the northern lights dance above the fjord, creating an unforgettable spectacle.",
+    "highlights": ["UNESCO fjord location", "Northern lights viewing", "Outdoor adventures", "New Nordic cuisine"],
+    "distance_to_airport_km": 110,
+    "distance_to_city_center_km": 1
+  },
+  {
+    "id": "H007",
+    "name": "Dubrovnik Pearl Resort",
+    "location": "Dubrovnik, Croatia",
+    "stars": 5,
+    "rating": 9.3,
+    "price_per_night_eur": 260,
+    "boards": ["Bed & Breakfast", "Half Board", "All Inclusive"],
+    "rooms": [
+      {"type": "Classic Sea View", "description": "32 sqm elegant room with Adriatic Sea views, king bed, marble bathroom, private balcony, and premium minibar.", "max_guests": 2},
+      {"type": "Old Town Suite", "description": "52 sqm suite with views of Dubrovnik's old town walls, separate living room, luxury bathroom with jacuzzi tub, and furnished terrace.", "max_guests": 3},
+      {"type": "Beach Bungalow", "description": "35 sqm standalone bungalow steps from the private beach, outdoor shower, hammock, king bed, and Mediterranean garden setting.", "max_guests": 2}
+    ],
+    "amenities": ["Private pebble beach", "Infinity pool", "Spa center", "Water sports", "3 restaurants", "Beach bar", "Old town shuttle", "Free WiFi", "Tennis court", "Diving center"],
+    "description": "Dubrovnik Pearl Resort is a stunning five-star property perched above the crystal-clear Adriatic Sea, just minutes from the UNESCO-listed Old Town. The resort combines Mediterranean elegance with modern luxury, offering a private beach, infinity pool seemingly merging with the sea, and a world-class spa. Three distinct restaurants serve everything from fresh Dalmatian seafood to international cuisine. Explore the ancient city walls, take a cable car to Mount Srd, or island-hop to nearby Lokrum. The perfect base for discovering the Pearl of the Adriatic.",
+    "highlights": ["Near UNESCO Old Town", "Private beach", "Adriatic Sea panorama", "Cultural excursions"],
+    "distance_to_airport_km": 22,
+    "distance_to_city_center_km": 3
+  },
+  {
+    "id": "H008",
+    "name": "Algarve Sun Beach Hotel",
+    "location": "Albufeira, Portugal",
+    "stars": 3,
+    "rating": 7.8,
+    "price_per_night_eur": 85,
+    "boards": ["Bed & Breakfast", "Half Board", "All Inclusive"],
+    "rooms": [
+      {"type": "Standard Double", "description": "20 sqm simple but clean room with double bed, air conditioning, small balcony with partial sea view, and bathroom with shower.", "max_guests": 2},
+      {"type": "Triple Room", "description": "26 sqm room with one double and one single bed, garden view, air conditioning, and bathroom. Good for small families or groups of three.", "max_guests": 3},
+      {"type": "Economy Single", "description": "15 sqm compact room with single bed, interior view, air conditioning, and en-suite shower. Perfect for solo budget travelers.", "max_guests": 1}
+    ],
+    "amenities": ["Outdoor pool", "Pool bar", "Buffet restaurant", "Free WiFi in lobby", "Sun terrace", "Game room", "Parking", "Bicycle rental"],
+    "description": "Algarve Sun Beach Hotel offers affordable comfort in the heart of Albufeira, one of the Algarve's most popular resort towns. Just a 10-minute walk from the famous Fisherman's Beach and the lively Old Town strip, this friendly hotel is ideal for budget-conscious travelers who want to enjoy the best of southern Portugal. The outdoor pool area is perfect for lazy days, while the buffet restaurant serves Portuguese and international dishes. Explore dramatic cliff-top beaches, go dolphin watching, or enjoy Albufeira's vibrant nightlife just steps away.",
+    "highlights": ["Budget-friendly", "Central Albufeira location", "Near beaches and nightlife", "Good base for Algarve exploration"],
+    "distance_to_airport_km": 40,
+    "distance_to_city_center_km": 0.8
+  },
+  {
+    "id": "H009",
+    "name": "Maldives Coral Paradise",
+    "location": "South Ari Atoll, Maldives",
+    "stars": 5,
+    "rating": 9.7,
+    "price_per_night_eur": 650,
+    "boards": ["Full Board", "All Inclusive", "Ultra All Inclusive"],
+    "rooms": [
+      {"type": "Overwater Villa", "description": "75 sqm villa on stilts over the lagoon with glass floor panels, private deck with steps into the ocean, outdoor shower, king bed, and butler service.", "max_guests": 2},
+      {"type": "Beach Villa", "description": "85 sqm villa with direct beach access, private garden with plunge pool, outdoor bathtub, king bed, and thatched-roof pavilion.", "max_guests": 3},
+      {"type": "Sunset Water Suite", "description": "120 sqm premium overwater suite facing west for sunset views, infinity pool, separate living room, wine cellar, and personal chef on request.", "max_guests": 2}
+    ],
+    "amenities": ["House reef snorkeling", "Diving center (PADI)", "Overwater spa", "Underwater restaurant", "Sunset dolphin cruise", "Private sandbank dining", "Water sports center", "Yoga pavilion", "Free WiFi", "Seaplane transfers"],
+    "description": "Maldives Coral Paradise is an exclusive island resort in the pristine South Ari Atoll, renowned for whale shark encounters and vibrant coral reefs. Each villa is a private sanctuary surrounded by turquoise waters and powder-white sand. Dine in the extraordinary underwater restaurant surrounded by marine life, enjoy a couples' massage in the overwater spa, or snorkel directly from your villa over the house reef teeming with tropical fish and sea turtles. The resort's marine biologist leads guided reef tours and conservation programs. The ultimate tropical luxury escape.",
+    "highlights": ["Overwater villas", "Whale shark encounters", "Underwater restaurant", "World-class diving"],
+    "distance_to_airport_km": 95,
+    "distance_to_city_center_km": 0
+  },
+  {
+    "id": "H010",
+    "name": "Prague Castle View Hotel",
+    "location": "Prague, Czech Republic",
+    "stars": 4,
+    "rating": 8.9,
+    "price_per_night_eur": 130,
+    "boards": ["Bed & Breakfast"],
+    "rooms": [
+      {"type": "Classic Double", "description": "22 sqm room in Art Nouveau style with double bed, city views, original wooden floors, modern bathroom, and complimentary minibar.", "max_guests": 2},
+      {"type": "Castle View Suite", "description": "40 sqm suite with direct Prague Castle views, separate sitting area, antique furnishings, luxury bathroom with bathtub, and Nespresso machine.", "max_guests": 2},
+      {"type": "Attic Room", "description": "18 sqm charming attic room with exposed wooden beams, skylight, double bed, compact bathroom. Cozy and affordable option in a premium location.", "max_guests": 2}
+    ],
+    "amenities": ["Rooftop terrace with castle views", "Wine cellar restaurant", "Lobby bar", "Free WiFi", "Concierge", "Bicycle rental", "Laundry service", "Meeting room"],
+    "description": "Prague Castle View Hotel is a beautifully restored Art Nouveau building in the historic Mala Strana district, offering stunning views of Prague Castle and Charles Bridge. The hotel blends period charm with modern amenities, featuring original architectural details, antique furnishings, and contemporary comforts. The wine cellar restaurant serves Czech and European cuisine paired with Moravian wines. Step outside to cobblestone streets, baroque churches, and the iconic Charles Bridge just a 5-minute walk away. An ideal base for exploring one of Europe's most beautiful cities.",
+    "highlights": ["Prague Castle views", "Historic Mala Strana location", "Art Nouveau architecture", "Walking distance to Charles Bridge"],
+    "distance_to_airport_km": 18,
+    "distance_to_city_center_km": 0.5
+  },
+  {
+    "id": "H011",
+    "name": "Tenerife Tropical Garden Resort",
+    "location": "Costa Adeje, Tenerife, Spain",
+    "stars": 4,
+    "rating": 8.6,
+    "price_per_night_eur": 160,
+    "boards": ["All Inclusive", "Half Board"],
+    "rooms": [
+      {"type": "Garden View Double", "description": "26 sqm room surrounded by tropical gardens, double bed, air conditioning, balcony, and bathroom with shower. Peaceful and quiet.", "max_guests": 2},
+      {"type": "Pool View Family", "description": "40 sqm room with double bed and sofa bed, direct pool views, mini-fridge, and spacious bathroom. Great for families with young children.", "max_guests": 4},
+      {"type": "Premium Terrace Suite", "description": "50 sqm suite with large furnished terrace, ocean views, king bed, living area, premium bathroom with jacuzzi tub, and VIP lounge access.", "max_guests": 2}
+    ],
+    "amenities": ["3 swimming pools", "Heated pool", "Kids pool with slides", "Spa & wellness center", "Gym", "2 restaurants", "Pool bar", "Snack bar", "Mini club", "Evening shows", "Free WiFi", "Parking"],
+    "description": "Tenerife Tropical Garden Resort is set within lush subtropical gardens in the upscale Costa Adeje area of Tenerife. The resort offers year-round sunshine, making it perfect for a winter escape or summer holiday. Three swimming pools cater to all ages, while the spa provides a range of relaxation treatments. The all-inclusive package includes meals at two restaurants, unlimited drinks, and daily snacks. Nearby attractions include Siam Park water park, whale watching excursions, and the volcanic landscapes of Mount Teide National Park.",
+    "highlights": ["Year-round sunshine", "Subtropical gardens", "Near Siam Park", "Mount Teide excursions"],
+    "distance_to_airport_km": 20,
+    "distance_to_city_center_km": 3
+  },
+  {
+    "id": "H012",
+    "name": "Lake Como Grand Villa",
+    "location": "Bellagio, Lake Como, Italy",
+    "stars": 5,
+    "rating": 9.4,
+    "price_per_night_eur": 380,
+    "boards": ["Bed & Breakfast", "Half Board"],
+    "rooms": [
+      {"type": "Lake View Deluxe", "description": "35 sqm room with panoramic Lake Como views, Italian marble bathroom, king bed with Egyptian cotton linens, and Juliet balcony.", "max_guests": 2},
+      {"type": "Villa Suite", "description": "70 sqm suite with private garden, lake-view terrace, separate living room with antique Italian furniture, and luxury bathroom with freestanding tub.", "max_guests": 3},
+      {"type": "Classic Room", "description": "24 sqm room with garden views, queen bed, elegant Italian decor, en-suite bathroom, and writing desk. Charming and comfortable.", "max_guests": 2}
+    ],
+    "amenities": ["Lakefront terrace", "Outdoor pool", "Private boat dock", "Michelin-starred restaurant", "Wine cellar", "Spa", "Gardens", "Free WiFi", "Concierge", "Cooking classes"],
+    "description": "Lake Como Grand Villa is a magnificent 19th-century villa converted into an exclusive hotel on the shores of Lake Como in picturesque Bellagio. The property features manicured Italian gardens cascading down to the lake, a Michelin-starred restaurant serving refined Northern Italian cuisine, and a serene spa overlooking the water. Explore the lake by private boat, take cooking classes with the hotel's chef, or simply relax on the lakefront terrace watching the play of light on the Alpine waters. A timeless Italian luxury experience in one of the world's most beautiful settings.",
+    "highlights": ["Lakefront villa setting", "Michelin-starred dining", "Private boat excursions", "Italian cooking classes"],
+    "distance_to_airport_km": 80,
+    "distance_to_city_center_km": 0.3
+  }
+]
